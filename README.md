@@ -1,0 +1,2 @@
+# SpecialtyCombatNew
+PluginSpecialty Baru
